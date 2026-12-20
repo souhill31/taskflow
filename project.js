@@ -14,25 +14,13 @@ sectionStats.className = "stats";
 listeTaches.before(sectionStats);
 
 function afficherStatistiques(taches) {
-  const total = taches.length;
-
-  const aFaire = taches.filter(function (tache) {
-    return tache.status === "à faire";
-  }).length;
-
-  const enCours = taches.filter(function (tache) {
-    return tache.status === "en cours";
-  }).length;
-
-  const terminees = taches.filter(function (tache) {
-    return tache.status === "terminée";
-  }).length;
+  const stats = calculerStatistiques(taches);
 
   sectionStats.innerHTML = `
-    <div class="stat"><strong>${total}</strong><span>Total</span></div>
-    <div class="stat"><strong>${aFaire}</strong><span>À faire</span></div>
-    <div class="stat"><strong>${enCours}</strong><span>En cours</span></div>
-    <div class="stat"><strong>${terminees}</strong><span>Terminées</span></div>
+    <div class="stat"><strong>${stats.total}</strong><span>Total</span></div>
+    <div class="stat"><strong>${stats.aFaire}</strong><span>À faire</span></div>
+    <div class="stat"><strong>${stats.enCours}</strong><span>En cours</span></div>
+    <div class="stat"><strong>${stats.terminees}</strong><span>Terminées</span></div>
   `;
 }
 

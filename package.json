@@ -1,0 +1,11 @@
+{
+  "name": "taskflow-frontend",
+  "version": "1.0.0",
+  "description": "Frontend de l'application TaskFlow",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}

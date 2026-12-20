@@ -22,12 +22,21 @@ Application web de gestion de projets et de tâches, réalisée dans le cadre de
 
 ## Technologies
 
-HTML, CSS et JavaScript natif, sans framework. API REST avec json-server et json-server-auth, déployée sur Vercel. Frontend hébergé sur GitHub Pages.
+HTML, CSS et JavaScript natif, sans framework. API REST avec json-server et json-server-auth, déployée sur Vercel. Frontend hébergé sur GitHub Pages. Tests unitaires avec Jest.
 
 ## Dépôts
 
 - Frontend : https://github.com/souhill31/taskflow
 - Backend : https://github.com/souhill31/taskflow-api
+
+## Tests
+
+```
+npm install
+npm test
+```
+
+Les tests portent sur `calculerStatistiques`, la fonction qui compte les tâches par statut : un cas normal et un cas limite (liste vide). Le backend possède ses propres tests, qui vérifient la validité de `db.json` et le chiffrement des mots de passe.
 
 ## Installation en local
 
